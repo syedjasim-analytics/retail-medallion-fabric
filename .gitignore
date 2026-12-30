@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local secrets / environment files
+.env
+.env.*
+*.local
+
+# Power BI Desktop local cache / user settings (keep the report definition itself)
+.pbi/
+*.pbip.local
+*.pbix
+*.pbit
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
